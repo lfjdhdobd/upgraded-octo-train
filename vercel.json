@@ -1,0 +1,9 @@
+{
+    "outputDirectory": "dist",
+    "rewrites": [
+        {
+            "source": "/((?!assets/|sw.js|manifest.json|logoOCP.jpeg|Site.avif|Site.png|.*\\..*).*)",
+            "destination": "/index.html"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+@layer base {
+    :root {
+        /* OCP Green: #00594C */
+        /* Using Hex because index.css expects full color values for var(--primary) */
+        --primary: #00594C;
+        --primary-foreground: #FFFFFF;
+
+        --ring: #00594C;
+
+        /* Also overriding green colors just in case */
+        --color-green-500: #00a88f;
+        --color-green-600: #008f7a;
+        --color-green-700: #00594C;
+        --color-green-800: #00453a;
+    }
+
+    .dark {
+        --primary: #00594C;
+        --primary-foreground: #FFFFFF;
+        --ring: #00594C;
+    }
+}
